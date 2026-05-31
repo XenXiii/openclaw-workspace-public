@@ -1,0 +1,38 @@
+﻿# === Personal data — never commit ===
+MEMORY.md
+memory/
+.secrets/
+*.env
+*.env.*
+auth-profiles*.json
+credentials/
+*.key
+*.pem
+*.pfx
+*.p12
+*.token
+*.pat
+
+# === Caches / build / heavy ===
+node_modules/
+.expo/
+dist/
+build/
+.gradle/
+ios/Pods/
+.openclaw-cli-images/
+.openclaw/
+.clawhub/
+tmp/
+temp/
+scratch/
+*.log
+*.tmp
+
+# === Project source (own repos) ===
+projects/
+
+# === OS junk ===
+Thumbs.db
+.DS_Store
+desktop.ini
